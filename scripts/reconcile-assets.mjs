@@ -34,3 +34,52 @@ await fs.writeFile(cityModule,citySource);
 console.log('Reconciled actual hosted assets; TIGER installed:',tiger.counties.filter(c=>c.installed).length,'city binaries:',installed.length);
 
 await fs.writeFile('public/city/index.json', JSON.stringify({version:1,measuredAt:new Date().toISOString(),sectors:cities,files:cities.map(c=>c.asset.path),installedFiles:installed.map(c=>c.asset.path)},null,2)+'\n');
+
+// --- Extended catalogs (red-team fix, 2026-12-22): every published `installed`
+// claim must equal disk truth (file present + size + SHA-256). Historical flags
+// are preserved as `referenceInstalled`; nothing is deleted from catalogs. ---
+const summary={prisec:0,demoTiles:0,terrain:0,packs:0,scenes:0,structureCells:0,places:0};
+async function readJson(rel){try{return JSON.parse(await fs.readFile(rel,'utf8'));}catch{return null;}}
+async function writeJson(rel,obj){await fs.writeFile(rel,JSON.stringify(obj,null,2)+'\n');}
+
+// Census PRISEC state graphs: previously shipped installed:true x52 with 0 files
+// on disk; loadPrsIndex() treats `installed !== false` as loadable, so this lied
+// to the router as well as to Map Library consumers reading the static catalog.
+const prisec=await readJson('public/prisec/index.json');
+if(prisec?.states){
+  for(const s of prisec.states){s.referenceInstalled??=s.installed; s.installed=await verified(s.file,s.bytes,s.sha256); if(s.installed)summary.prisec++;}
+  await writeJson('public/prisec/index.json',prisec);
+}
+// Demo aerial tiles: installed flags must match hosted files.
+const demoTiles=await readJson('public/demo-tiles/index.json');
+if(Array.isArray(demoTiles)){
+  for(const t of demoTiles){t.referenceInstalled??=t.installed; t.installed=await verified(t.url,t.bytes,t.sha256); if(t.installed)summary.demoTiles++;}
+  await writeJson('public/demo-tiles/index.json',demoTiles);
+}
+// Places manifests carry no installed flag (server verifies by hash), but record
+// disk truth explicitly so static consumers cannot mistake a catalog for hosted data.
+const places=await readJson('public/places/index.json');
+if(places){
+  for(const k of ['cityhalls','pharmacy24','museums']){
+    const m=places[k]; if(!m?.path)continue;
+    m.referenceInstalled??=m.installed; m.installed=await verified(m.path,m.bytes,m.sha256); if(m.installed)summary.places++;
+  }
+  await writeJson('public/places/index.json',places);
+}
+// Structure cells: per-cell installed flag from size+SHA verification.
+const structure=await readJson('public/structure-cells/index.json');
+if(structure?.cells){
+  for(const c of structure.cells){c.referenceInstalled??=c.installed; c.installed=await verified(c.path,c.bytes,c.sha256); if(c.installed)summary.structureCells++;}
+  await writeJson('public/structure-cells/index.json',structure);
+}
+// Path-list catalogs (terrain/packs/scenes): `files` is consumed as "available to
+// fetch" (buildingScenes, localCoverage), so publish only hosted paths there and
+// keep the full historical catalog under `catalogFiles`.
+for(const [rel,key] of [['public/terrain/index.json','terrain'],['public/packs/index.json','packs'],['public/scenes/index.json','scenes']]){
+  const doc=await readJson(rel); if(!doc?.files)continue;
+  const hostedOnly=doc.files.filter(f=>paths.includes(f.startsWith('/')?f:'/'+f));
+  doc.catalogFiles=doc.files; doc.files=hostedOnly; doc.measuredAt=new Date().toISOString();
+  summary[key]=hostedOnly.length;
+  await writeJson(rel,doc);
+}
+console.log('Extended reconciliation:',JSON.stringify(summary));

@@ -10,6 +10,7 @@ A working continuation of the supplied WatchNav application: its original map re
 - **`/wrist?wearable=1`** — dedicated watch-sized entry. Send an accessible **HTTPS** URL in Messages or Mail. The wrist bundle excludes the desktop console and QR encoder. The PWA manifest requests fullscreen; the viewer determines whether it is available.
 - **System stats → Features & counts / Unfinished tasks** — downloadable ledgers, also available in [docs/FEATURE_LEDGER.md](docs/FEATURE_LEDGER.md) and [docs/TASK_LEDGER.md](docs/TASK_LEDGER.md).
 - **`/api/coverage`** — timestamped database counts plus hash-verified map inventory. **`/workspace-ledger.json`** is the published handoff snapshot.
+- **Catalog honesty guard** — `node scripts/audit-honesty.mjs` fails if any `installed` claim, master-map total, or seam-join count drifts from size+SHA-256-verified disk truth. See [docs/HONESTY_AUDIT.md](docs/HONESTY_AUDIT.md) for the 2026-12-22 red-team findings (stale catalogs, false PRISEC-installed flags, 1,055→4 verified joins, health-endpoint semantics).
 - **Open on watch → Download hardware-test export** — portable source and local maps, without credentials, user journeys, caches, or the original large PBF inputs.
 
 **Read the unfinished-task ledger before the next development pass.** It distinguishes completed implementation, incomplete source coverage, provider dependencies, and unverified hardware behavior.

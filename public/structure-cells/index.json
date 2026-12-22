@@ -13,7 +13,8 @@
       "buildings": 347,
       "source": "OSM + FEMA/ORNL USA Structures",
       "limited": true,
-      "fetchedAt": "2026-12-05T19:37:23.264Z"
+      "fetchedAt": "2026-12-05T19:37:23.264Z",
+      "installed": false
     },
     {
       "city": "New York",
@@ -26,7 +27,8 @@
       "buildings": 85,
       "source": "FEMA/ORNL USA Structures",
       "limited": true,
-      "fetchedAt": "2026-12-05T19:38:50.328Z"
+      "fetchedAt": "2026-12-05T19:38:50.328Z",
+      "installed": false
     },
     {
       "city": "Chicago",
@@ -39,7 +41,8 @@
       "buildings": 119,
       "source": "FEMA/ORNL USA Structures",
       "limited": true,
-      "fetchedAt": "2026-12-05T19:39:03.344Z"
+      "fetchedAt": "2026-12-05T19:39:03.344Z",
+      "installed": false
     },
     {
       "city": "Los Angeles",
@@ -52,7 +55,8 @@
       "buildings": 120,
       "source": "FEMA/ORNL USA Structures",
       "limited": true,
-      "fetchedAt": "2026-12-05T19:39:16.356Z"
+      "fetchedAt": "2026-12-05T19:39:16.356Z",
+      "installed": false
     },
     {
       "city": "Denver",
@@ -65,7 +69,8 @@
       "buildings": 749,
       "source": "OSM + FEMA/ORNL USA Structures",
       "limited": true,
-      "fetchedAt": "2026-12-05T19:39:20.150Z"
+      "fetchedAt": "2026-12-05T19:39:20.150Z",
+      "installed": false
     },
     {
       "city": "Seattle",
@@ -78,7 +83,8 @@
       "buildings": 562,
       "source": "OSM + FEMA/ORNL USA Structures",
       "limited": true,
-      "fetchedAt": "2026-12-05T19:39:24.739Z"
+      "fetchedAt": "2026-12-05T19:39:24.739Z",
+      "installed": false
     },
     {
       "city": "Dallas",
@@ -91,7 +97,8 @@
       "buildings": 190,
       "source": "OSM + FEMA/ORNL USA Structures",
       "limited": true,
-      "fetchedAt": "2026-12-05T19:39:26.709Z"
+      "fetchedAt": "2026-12-05T19:39:26.709Z",
+      "installed": false
     },
     {
       "city": "Atlanta",
@@ -104,7 +111,8 @@
       "buildings": 299,
       "source": "OSM + FEMA/ORNL USA Structures",
       "limited": true,
-      "fetchedAt": "2026-12-05T19:39:28.628Z"
+      "fetchedAt": "2026-12-05T19:39:28.628Z",
+      "installed": false
     },
     {
       "city": "Toronto",
@@ -117,7 +125,8 @@
       "buildings": 940,
       "source": "OpenStreetMap",
       "limited": false,
-      "fetchedAt": "2026-12-05T19:39:31.632Z"
+      "fetchedAt": "2026-12-05T19:39:31.632Z",
+      "installed": false
     },
     {
       "city": "Vancouver",
@@ -130,7 +139,8 @@
       "buildings": 623,
       "source": "OpenStreetMap",
       "limited": false,
-      "fetchedAt": "2026-12-05T19:39:34.049Z"
+      "fetchedAt": "2026-12-05T19:39:34.049Z",
+      "installed": false
     },
     {
       "city": "Mexico City",
@@ -143,7 +153,8 @@
       "buildings": 1153,
       "source": "OpenStreetMap",
       "limited": false,
-      "fetchedAt": "2026-12-05T19:39:35.552Z"
+      "fetchedAt": "2026-12-05T19:39:35.552Z",
+      "installed": false
     }
   ]
 }

@@ -1,6 +1,8 @@
 {
   "version": 1,
-  "files": [
+  "files": [],
+  "residentialFiles": [],
+  "catalogFiles": [
     "/scenes/cary-nc540.fa1273258f86.bin",
     "/scenes/cary-east.a29f4a2ae8f3.bin",
     "/scenes/morrisville-davis.8d635505d748.bin",
@@ -14,5 +16,5 @@
     "/scenes/cary-us64.9cb3cbe59c25.bin",
     "/scenes/apex-north.fa1fa1d2bb43.bin"
   ],
-  "residentialFiles": []
+  "measuredAt": "2026-12-22T19:55:55.836Z"
 }

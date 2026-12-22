@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "testedAt": "2026-12-18T03:29:42.790Z",
+  "testedAt": "2026-12-22T19:57:02.829Z",
   "lines": [
     "PASS 1. SAVED + RECEIPTS caches survive SW upgrades (only shell-* rotated) — shell upgrades preserve maps by construction",
     "PASS 2. saveMap verifies SHA-256 per part + readback after put before receipt — no phantom Saved entries",
