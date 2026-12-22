@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { inflateRawSync } from 'node:zlib';
 const read = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 const digest = b => crypto.createHash('sha256').update(b).digest('hex');
 async function verified(rel,bytes,sha) {
@@ -12,7 +13,22 @@ async function verified(rel,bytes,sha) {
 }
 const index=read('public/routing/index.json'), source=read('scripts/geofabrik/regions.json').regions;
 const sourceById=new Map(source.map(r=>[r.id,r]));
-const neighborhoods=read('public/neighborhoods.json').filter(n=>{try{const b=Buffer.from(read('data/neighborhoods/'+n.id+'.json').graph,'base64');return b.length===n.bytes&&digest(b)===n.sha256;}catch{return false;}}), neighborhoodIds=new Set(neighborhoods.map(r=>r.id));
+// Minimal WNZ1 reader (same layout as src/lib/shardContainer.ts); only the graph section is needed for the verified count.
+function readNeighborsWnZ(id) {
+  const buf = fs.readFileSync('data/neighborhoods/' + id + '.wnz');
+  if (buf.length < 9 || buf.toString('ascii', 0, 4) !== 'WNZ1') throw new Error('bad magic');
+  let o = 4;
+  const metaLen = buf.readUInt32LE(o); o += 4;
+  o += metaLen; // meta section is not needed for the graph hash; skipping it is safe
+  const count = buf.readUInt8(o); o += 1;
+  for (let i = 0; i < count; i++) {
+    const keyId = buf.readUInt8(o); const len = buf.readUInt32LE(o + 1); o += 5;
+    if (keyId === 1) return buf.subarray(o, o + len); // graph section
+    o += len;
+  }
+  return null;
+}
+const neighborhoods=read('public/neighborhoods.json').filter(n=>{try{const wnz=fs.existsSync('data/neighborhoods/'+n.id+'.wnz');let b;if(wnz){b=readNeighborsWnZ(n.id);}else{b=Buffer.from(read('data/neighborhoods/'+n.id+'.json').graph,'base64');}return b&&b.length===n.bytes&&digest(b)===n.sha256;}catch{return false;}}), neighborhoodIds=new Set(neighborhoods.map(r=>r.id));
 const coverage=read('public/coverage.json');
 const regions=[];
 for(const r of index.regions) {

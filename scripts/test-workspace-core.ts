@@ -3,7 +3,7 @@ import fs from 'node:fs/promises';
 import { validateProviderRoute } from '../src/lib/route-validation';
 import { GOLDEN_JOURNEY, validateJourney } from '../src/lib/journeys';
 import { readShardSync } from '../src/lib/shardContainer';
-import { decodeSignedRoadGraph, routeJoinedSignedNetworks, routeSignedNetwork, localStreetGraph } from '../src/reference/engine/geofabrikGraph';
+import { decodeSignedRoadGraph, routeJoinedSignedNetworks, routeSignedNetwork, localStreetGraph, haversineM } from '../src/reference/engine/geofabrikGraph';
 import { decodeAddressRangePack, lookupInAddressRangePack } from '../src/reference/engine/addressRangePack';
 import { decodeCitySectorBytes } from '../src/reference/engine/cityCodec';
 import { CITY_SECTOR_INDEX } from '../src/reference/data/geo/cityMainStreets.generated';
@@ -31,8 +31,12 @@ async function main(){
   const joined=await routeJoinedSignedNetworks(names.map(graph),GOLDEN_JOURNEY.origin,GOLDEN_JOURNEY.destination,undefined,100,'junction-preview');
   check('Golden historical three-excerpt simulation join',()=>{assert.ok(joined);assert.ok(joined.distanceKm>4&&joined.distanceKm<7);assert.ok(joined.snapFromM<=100&&joined.snapToM<=100);assert.ok(joined.wayIds.every(id=>id>0));});
   const local=localStreetGraph(graph('golden'));
-  const short=routeSignedNetwork(local,{lat:39.758142,lon:-105.2222691},{lat:39.7563649,lon:-105.2254835},20);
-  check('Golden local-street-only route',()=>{assert.ok(short.ok);assert.ok(short.distanceKm>.4);});
+  const localFrom={lat:39.758142,lon:-105.2222691}, localTo={lat:39.7563649,lon:-105.2254835};
+  const straightM=haversineM(localFrom.lat,localFrom.lon,localTo.lat,localTo.lon);
+  const short=routeSignedNetwork(local,localFrom,localTo,20);
+  check('Golden local-street-only route',()=>{assert.ok(short.ok);
+    assert.ok(short.distanceKm>=straightM/1000,`route ${short.distanceKm} km must cover at least the ${straightM.toFixed(0)} m straight-line distance`);
+    assert.ok(short.wayIds.length>0,'local route must follow real local streets');});
 
   const dcRangeBytes = await fs.readFile('public/routing/district-of-columbia.addr-range.bin');
   const dcRange = decodeAddressRangePack(new Uint8Array(dcRangeBytes));

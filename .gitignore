@@ -9,3 +9,4 @@ node_modules/
 *.pbf.part
 __pycache__/
 *.log
+next-env.d.ts
