@@ -366,7 +366,7 @@
     {
       "id": "arizona-hwy",
       "file": "arizona-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 2014,
       "restrictionRelations": 4559,
@@ -1235,7 +1235,7 @@
     {
       "id": "colorado",
       "file": "colorado.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 6384,
       "restrictionRelations": 9727,
@@ -1268,7 +1268,7 @@
       "addrSha256": "3fc13d3519e0eba2a50edf79c5ad7f6c7038a8fbbf1406538d7a2af570ce7a78",
       "addrCount": 245787,
       "referenceInstalled": true,
-      "addressInstalled": true,
+      "addressInstalled": false,
       "losslessOptimization": {
         "addrFile": {
           "rawSha256": "54e36d59b2e2fd2efdb3a25c2bd8057015a285976815bc707da4f468f01c5051",
@@ -1292,7 +1292,7 @@
     {
       "id": "colorado-cell-63-35",
       "file": "colorado-cell-63-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1343,7 +1343,7 @@
     {
       "id": "colorado-cell-63-36",
       "file": "colorado-cell-63-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1394,7 +1394,7 @@
     {
       "id": "colorado-cell-63-37",
       "file": "colorado-cell-63-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1445,7 +1445,7 @@
     {
       "id": "colorado-cell-63-38",
       "file": "colorado-cell-63-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1496,7 +1496,7 @@
     {
       "id": "colorado-cell-63-39",
       "file": "colorado-cell-63-39.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1547,7 +1547,7 @@
     {
       "id": "colorado-cell-64-35",
       "file": "colorado-cell-64-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1598,7 +1598,7 @@
     {
       "id": "colorado-cell-64-36",
       "file": "colorado-cell-64-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1649,7 +1649,7 @@
     {
       "id": "colorado-cell-64-37-0",
       "file": "colorado-cell-64-37-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1700,7 +1700,7 @@
     {
       "id": "colorado-cell-64-37-1",
       "file": "colorado-cell-64-37-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1751,7 +1751,7 @@
     {
       "id": "colorado-cell-64-37-2-0",
       "file": "colorado-cell-64-37-2-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1802,7 +1802,7 @@
     {
       "id": "colorado-cell-64-37-2-1",
       "file": "colorado-cell-64-37-2-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1853,7 +1853,7 @@
     {
       "id": "colorado-cell-64-37-2-2",
       "file": "colorado-cell-64-37-2-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1904,7 +1904,7 @@
     {
       "id": "colorado-cell-64-37-2-3",
       "file": "colorado-cell-64-37-2-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -1955,7 +1955,7 @@
     {
       "id": "colorado-cell-64-37-3-0",
       "file": "colorado-cell-64-37-3-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2006,7 +2006,7 @@
     {
       "id": "colorado-cell-64-37-3-1",
       "file": "colorado-cell-64-37-3-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2057,7 +2057,7 @@
     {
       "id": "colorado-cell-64-37-3-2-0",
       "file": "colorado-cell-64-37-3-2-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2108,7 +2108,7 @@
     {
       "id": "colorado-cell-64-37-3-2-1",
       "file": "colorado-cell-64-37-3-2-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2159,7 +2159,7 @@
     {
       "id": "colorado-cell-64-37-3-2-2",
       "file": "colorado-cell-64-37-3-2-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2210,7 +2210,7 @@
     {
       "id": "colorado-cell-64-37-3-2-3",
       "file": "colorado-cell-64-37-3-2-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2261,7 +2261,7 @@
     {
       "id": "colorado-cell-64-37-3-3",
       "file": "colorado-cell-64-37-3-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2312,7 +2312,7 @@
     {
       "id": "colorado-cell-64-38",
       "file": "colorado-cell-64-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2363,7 +2363,7 @@
     {
       "id": "colorado-cell-64-39",
       "file": "colorado-cell-64-39.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2414,7 +2414,7 @@
     {
       "id": "colorado-cell-65-35",
       "file": "colorado-cell-65-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2465,7 +2465,7 @@
     {
       "id": "colorado-cell-65-36",
       "file": "colorado-cell-65-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2516,7 +2516,7 @@
     {
       "id": "colorado-cell-65-37",
       "file": "colorado-cell-65-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2567,7 +2567,7 @@
     {
       "id": "colorado-cell-65-38",
       "file": "colorado-cell-65-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2618,7 +2618,7 @@
     {
       "id": "colorado-cell-65-39",
       "file": "colorado-cell-65-39.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2715,7 +2715,7 @@
     {
       "id": "colorado-hwy",
       "file": "colorado-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 3444,
       "restrictionRelations": 5733,
@@ -2840,7 +2840,7 @@
     {
       "id": "connecticut",
       "file": "connecticut.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 1982,
       "restrictionRelations": 3285,
@@ -2884,12 +2884,12 @@
         }
       },
       "referenceInstalled": true,
-      "addressInstalled": true
+      "addressInstalled": false
     },
     {
       "id": "connecticut-cell-65-53-0",
       "file": "connecticut-cell-65-53-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2940,7 +2940,7 @@
     {
       "id": "connecticut-cell-65-53-2",
       "file": "connecticut-cell-65-53-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -2991,7 +2991,7 @@
     {
       "id": "connecticut-cell-65-53-3-0",
       "file": "connecticut-cell-65-53-3-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -3042,7 +3042,7 @@
     {
       "id": "connecticut-cell-65-53-3-1",
       "file": "connecticut-cell-65-53-3-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -3093,7 +3093,7 @@
     {
       "id": "connecticut-cell-65-53-3-2",
       "file": "connecticut-cell-65-53-3-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -3144,7 +3144,7 @@
     {
       "id": "connecticut-cell-65-53-3-3",
       "file": "connecticut-cell-65-53-3-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -3195,7 +3195,7 @@
     {
       "id": "connecticut-cell-65-54",
       "file": "connecticut-cell-65-54.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -3246,7 +3246,7 @@
     {
       "id": "connecticut-cell-66-53",
       "file": "connecticut-cell-66-53.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -3297,7 +3297,7 @@
     {
       "id": "connecticut-cell-66-54",
       "file": "connecticut-cell-66-54.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -3348,7 +3348,7 @@
     {
       "id": "connecticut-hwy",
       "file": "connecticut-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 1131,
       "restrictionRelations": 1754,
@@ -3616,7 +3616,7 @@
     {
       "id": "delaware",
       "file": "delaware.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 1353,
       "restrictionRelations": 1916,
@@ -3649,7 +3649,7 @@
       "addrSha256": "b9ca11683d4dd36fe716a5dccbc5117c8d2a98bdc39908a3fbe53fa9c7c4cfc0",
       "addrCount": 8116,
       "referenceInstalled": true,
-      "addressInstalled": true,
+      "addressInstalled": false,
       "losslessOptimization": {
         "addrFile": {
           "rawSha256": "0eba48c9216b8f6f55f92d74c7ef70e5b379eb2c1c108973fd427ffaac98d0bb",
@@ -3665,7 +3665,7 @@
     {
       "id": "delaware-hwy",
       "file": "delaware-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 644,
       "restrictionRelations": 1050,
@@ -3939,7 +3939,7 @@
     {
       "id": "district-of-columbia",
       "file": "district-of-columbia.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 1302,
       "restrictionRelations": 2027,
@@ -3972,7 +3972,7 @@
       "regionName": "District of Columbia, USA",
       "sourceUrl": "https://download.geofabrik.de/north-america/us/district-of-columbia.html",
       "referenceInstalled": true,
-      "addressInstalled": true,
+      "addressInstalled": false,
       "losslessOptimization": {
         "addrFile": {
           "rawSha256": "5b91aa253e66778ae4899fbf4f7f4e48491d8f26447d23b1f722c794ed8952a1",
@@ -3996,7 +3996,7 @@
     {
       "id": "district-of-columbia-hwy",
       "file": "district-of-columbia-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 785,
       "restrictionRelations": 1467,
@@ -4512,7 +4512,7 @@
     {
       "id": "golden-front-range-local",
       "file": "golden-front-range-local.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 142,
       "restrictionRelations": 9727,
@@ -4581,7 +4581,7 @@
       "sourceUrl": "https://download.geofabrik.de/north-america/us/colorado.html",
       "sourceNote": "Whole OSM ways touching the Golden-area clip. No claim of complete turn-law, access or address coverage.",
       "referenceInstalled": true,
-      "addressInstalled": true,
+      "addressInstalled": false,
       "losslessOptimization": {
         "addrFile": {
           "rawSha256": "d941e4e100ed355d93ba6720a79e1d908b1968977f1575790de6ffcacd6962de",
@@ -6232,7 +6232,7 @@
     {
       "id": "maine",
       "file": "maine.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 723,
       "restrictionRelations": 1017,
@@ -6265,7 +6265,7 @@
       "addrSha256": "efb54ddbc464461f24f033694f67a21e1d96f7486ee5a15a478fa1fa67c13d9f",
       "addrCount": 525960,
       "referenceInstalled": true,
-      "addressInstalled": true,
+      "addressInstalled": false,
       "losslessOptimization": {
         "addrFile": {
           "rawSha256": "d81b240336fc998554b830a02d627db493ad132e1a875e846ac0c5b546cc6b5c",
@@ -6281,7 +6281,7 @@
     {
       "id": "maine-cell-66-54",
       "file": "maine-cell-66-54.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -6332,7 +6332,7 @@
     {
       "id": "maine-cell-66-55",
       "file": "maine-cell-66-55.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -6383,7 +6383,7 @@
     {
       "id": "maine-cell-67-54",
       "file": "maine-cell-67-54.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -6434,7 +6434,7 @@
     {
       "id": "maine-cell-67-55",
       "file": "maine-cell-67-55.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -6485,7 +6485,7 @@
     {
       "id": "maine-cell-67-56",
       "file": "maine-cell-67-56.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -6536,7 +6536,7 @@
     {
       "id": "maine-cell-68-54",
       "file": "maine-cell-68-54.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -6587,7 +6587,7 @@
     {
       "id": "maine-cell-68-55",
       "file": "maine-cell-68-55.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -6638,7 +6638,7 @@
     {
       "id": "maine-cell-68-56",
       "file": "maine-cell-68-56.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -6689,7 +6689,7 @@
     {
       "id": "maine-hwy",
       "file": "maine-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 526,
       "restrictionRelations": 678,
@@ -6881,7 +6881,7 @@
     {
       "id": "maryland",
       "file": "maryland.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 5516,
       "restrictionRelations": 8934,
@@ -6915,7 +6915,7 @@
       "addrSha256": "e7beaf5eb9937cc866e0c4d932d70fa834d823bca46fbdef73b63ca7cdde0db2",
       "addrCount": 195641,
       "referenceInstalled": true,
-      "addressInstalled": true
+      "addressInstalled": false
     },
     {
       "id": "maryland-baltimore",
@@ -7058,7 +7058,7 @@
     {
       "id": "maryland-hwy",
       "file": "maryland-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 3407,
       "restrictionRelations": 5853,
@@ -7121,7 +7121,7 @@
     {
       "id": "massachusetts",
       "file": "massachusetts.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 5655,
       "restrictionRelations": 8956,
@@ -7165,12 +7165,12 @@
         }
       },
       "referenceInstalled": true,
-      "addressInstalled": true
+      "addressInstalled": false
     },
     {
       "id": "massachusetts-hwy",
       "file": "massachusetts-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 3729,
       "restrictionRelations": 5810,
@@ -7473,7 +7473,7 @@
     {
       "id": "mexico-hwy",
       "file": "mexico-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 3635,
       "restrictionRelations": 7232,
@@ -7536,7 +7536,7 @@
     {
       "id": "mexico-hwy-cell-52-41",
       "file": "mexico-hwy-cell-52-41.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -7587,7 +7587,7 @@
     {
       "id": "mexico-hwy-cell-52-42",
       "file": "mexico-hwy-cell-52-42.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -7638,7 +7638,7 @@
     {
       "id": "mexico-hwy-cell-52-43",
       "file": "mexico-hwy-cell-52-43.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -7689,7 +7689,7 @@
     {
       "id": "mexico-hwy-cell-52-44",
       "file": "mexico-hwy-cell-52-44.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -7740,7 +7740,7 @@
     {
       "id": "mexico-hwy-cell-53-38",
       "file": "mexico-hwy-cell-53-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -7791,7 +7791,7 @@
     {
       "id": "mexico-hwy-cell-53-39",
       "file": "mexico-hwy-cell-53-39.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -7842,7 +7842,7 @@
     {
       "id": "mexico-hwy-cell-53-40",
       "file": "mexico-hwy-cell-53-40.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -7893,7 +7893,7 @@
     {
       "id": "mexico-hwy-cell-53-41",
       "file": "mexico-hwy-cell-53-41.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -7944,7 +7944,7 @@
     {
       "id": "mexico-hwy-cell-53-42",
       "file": "mexico-hwy-cell-53-42.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -7995,7 +7995,7 @@
     {
       "id": "mexico-hwy-cell-53-43",
       "file": "mexico-hwy-cell-53-43.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8046,7 +8046,7 @@
     {
       "id": "mexico-hwy-cell-53-44",
       "file": "mexico-hwy-cell-53-44.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8097,7 +8097,7 @@
     {
       "id": "mexico-hwy-cell-53-45",
       "file": "mexico-hwy-cell-53-45.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8148,7 +8148,7 @@
     {
       "id": "mexico-hwy-cell-54-37",
       "file": "mexico-hwy-cell-54-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8199,7 +8199,7 @@
     {
       "id": "mexico-hwy-cell-54-38",
       "file": "mexico-hwy-cell-54-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8250,7 +8250,7 @@
     {
       "id": "mexico-hwy-cell-54-39",
       "file": "mexico-hwy-cell-54-39.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8301,7 +8301,7 @@
     {
       "id": "mexico-hwy-cell-54-40",
       "file": "mexico-hwy-cell-54-40.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8352,7 +8352,7 @@
     {
       "id": "mexico-hwy-cell-54-41",
       "file": "mexico-hwy-cell-54-41.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8403,7 +8403,7 @@
     {
       "id": "mexico-hwy-cell-54-42",
       "file": "mexico-hwy-cell-54-42.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8454,7 +8454,7 @@
     {
       "id": "mexico-hwy-cell-54-43",
       "file": "mexico-hwy-cell-54-43.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8505,7 +8505,7 @@
     {
       "id": "mexico-hwy-cell-54-44",
       "file": "mexico-hwy-cell-54-44.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8556,7 +8556,7 @@
     {
       "id": "mexico-hwy-cell-54-45",
       "file": "mexico-hwy-cell-54-45.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8607,7 +8607,7 @@
     {
       "id": "mexico-hwy-cell-54-46",
       "file": "mexico-hwy-cell-54-46.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8658,7 +8658,7 @@
     {
       "id": "mexico-hwy-cell-55-37",
       "file": "mexico-hwy-cell-55-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8709,7 +8709,7 @@
     {
       "id": "mexico-hwy-cell-55-38",
       "file": "mexico-hwy-cell-55-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8760,7 +8760,7 @@
     {
       "id": "mexico-hwy-cell-55-39",
       "file": "mexico-hwy-cell-55-39.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8811,7 +8811,7 @@
     {
       "id": "mexico-hwy-cell-55-40",
       "file": "mexico-hwy-cell-55-40.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8862,7 +8862,7 @@
     {
       "id": "mexico-hwy-cell-55-41",
       "file": "mexico-hwy-cell-55-41.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8913,7 +8913,7 @@
     {
       "id": "mexico-hwy-cell-55-44",
       "file": "mexico-hwy-cell-55-44.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -8964,7 +8964,7 @@
     {
       "id": "mexico-hwy-cell-55-45",
       "file": "mexico-hwy-cell-55-45.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9015,7 +9015,7 @@
     {
       "id": "mexico-hwy-cell-55-46",
       "file": "mexico-hwy-cell-55-46.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9066,7 +9066,7 @@
     {
       "id": "mexico-hwy-cell-56-34",
       "file": "mexico-hwy-cell-56-34.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9117,7 +9117,7 @@
     {
       "id": "mexico-hwy-cell-56-35",
       "file": "mexico-hwy-cell-56-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9168,7 +9168,7 @@
     {
       "id": "mexico-hwy-cell-56-36",
       "file": "mexico-hwy-cell-56-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9219,7 +9219,7 @@
     {
       "id": "mexico-hwy-cell-56-37",
       "file": "mexico-hwy-cell-56-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9270,7 +9270,7 @@
     {
       "id": "mexico-hwy-cell-56-38",
       "file": "mexico-hwy-cell-56-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9321,7 +9321,7 @@
     {
       "id": "mexico-hwy-cell-56-39",
       "file": "mexico-hwy-cell-56-39.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9372,7 +9372,7 @@
     {
       "id": "mexico-hwy-cell-56-40",
       "file": "mexico-hwy-cell-56-40.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9423,7 +9423,7 @@
     {
       "id": "mexico-hwy-cell-56-41",
       "file": "mexico-hwy-cell-56-41.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9474,7 +9474,7 @@
     {
       "id": "mexico-hwy-cell-57-33",
       "file": "mexico-hwy-cell-57-33.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9525,7 +9525,7 @@
     {
       "id": "mexico-hwy-cell-57-34",
       "file": "mexico-hwy-cell-57-34.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9576,7 +9576,7 @@
     {
       "id": "mexico-hwy-cell-57-35",
       "file": "mexico-hwy-cell-57-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9627,7 +9627,7 @@
     {
       "id": "mexico-hwy-cell-57-36",
       "file": "mexico-hwy-cell-57-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9678,7 +9678,7 @@
     {
       "id": "mexico-hwy-cell-57-37",
       "file": "mexico-hwy-cell-57-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9729,7 +9729,7 @@
     {
       "id": "mexico-hwy-cell-57-38",
       "file": "mexico-hwy-cell-57-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9780,7 +9780,7 @@
     {
       "id": "mexico-hwy-cell-57-39",
       "file": "mexico-hwy-cell-57-39.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9831,7 +9831,7 @@
     {
       "id": "mexico-hwy-cell-57-40",
       "file": "mexico-hwy-cell-57-40.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9882,7 +9882,7 @@
     {
       "id": "mexico-hwy-cell-57-41",
       "file": "mexico-hwy-cell-57-41.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9933,7 +9933,7 @@
     {
       "id": "mexico-hwy-cell-58-32",
       "file": "mexico-hwy-cell-58-32.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -9984,7 +9984,7 @@
     {
       "id": "mexico-hwy-cell-58-33",
       "file": "mexico-hwy-cell-58-33.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10035,7 +10035,7 @@
     {
       "id": "mexico-hwy-cell-58-34",
       "file": "mexico-hwy-cell-58-34.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10086,7 +10086,7 @@
     {
       "id": "mexico-hwy-cell-58-35",
       "file": "mexico-hwy-cell-58-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10137,7 +10137,7 @@
     {
       "id": "mexico-hwy-cell-58-36",
       "file": "mexico-hwy-cell-58-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10188,7 +10188,7 @@
     {
       "id": "mexico-hwy-cell-58-37",
       "file": "mexico-hwy-cell-58-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10239,7 +10239,7 @@
     {
       "id": "mexico-hwy-cell-58-38",
       "file": "mexico-hwy-cell-58-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10290,7 +10290,7 @@
     {
       "id": "mexico-hwy-cell-58-39",
       "file": "mexico-hwy-cell-58-39.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10341,7 +10341,7 @@
     {
       "id": "mexico-hwy-cell-58-40",
       "file": "mexico-hwy-cell-58-40.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10392,7 +10392,7 @@
     {
       "id": "mexico-hwy-cell-58-41",
       "file": "mexico-hwy-cell-58-41.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10443,7 +10443,7 @@
     {
       "id": "mexico-hwy-cell-59-32",
       "file": "mexico-hwy-cell-59-32.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10494,7 +10494,7 @@
     {
       "id": "mexico-hwy-cell-59-33",
       "file": "mexico-hwy-cell-59-33.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10545,7 +10545,7 @@
     {
       "id": "mexico-hwy-cell-59-34",
       "file": "mexico-hwy-cell-59-34.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10596,7 +10596,7 @@
     {
       "id": "mexico-hwy-cell-59-35",
       "file": "mexico-hwy-cell-59-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10647,7 +10647,7 @@
     {
       "id": "mexico-hwy-cell-59-36",
       "file": "mexico-hwy-cell-59-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10698,7 +10698,7 @@
     {
       "id": "mexico-hwy-cell-59-37",
       "file": "mexico-hwy-cell-59-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10749,7 +10749,7 @@
     {
       "id": "mexico-hwy-cell-59-38",
       "file": "mexico-hwy-cell-59-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10800,7 +10800,7 @@
     {
       "id": "mexico-hwy-cell-59-39",
       "file": "mexico-hwy-cell-59-39.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10851,7 +10851,7 @@
     {
       "id": "mexico-hwy-cell-59-40",
       "file": "mexico-hwy-cell-59-40.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10902,7 +10902,7 @@
     {
       "id": "mexico-hwy-cell-60-31",
       "file": "mexico-hwy-cell-60-31.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -10953,7 +10953,7 @@
     {
       "id": "mexico-hwy-cell-60-32",
       "file": "mexico-hwy-cell-60-32.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -11004,7 +11004,7 @@
     {
       "id": "mexico-hwy-cell-60-33",
       "file": "mexico-hwy-cell-60-33.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -11055,7 +11055,7 @@
     {
       "id": "mexico-hwy-cell-60-34",
       "file": "mexico-hwy-cell-60-34.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -11106,7 +11106,7 @@
     {
       "id": "mexico-hwy-cell-60-35",
       "file": "mexico-hwy-cell-60-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -11157,7 +11157,7 @@
     {
       "id": "mexico-hwy-cell-60-36",
       "file": "mexico-hwy-cell-60-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -11208,7 +11208,7 @@
     {
       "id": "mexico-hwy-cell-60-37",
       "file": "mexico-hwy-cell-60-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -11259,7 +11259,7 @@
     {
       "id": "mexico-hwy-cell-61-31",
       "file": "mexico-hwy-cell-61-31.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -11310,7 +11310,7 @@
     {
       "id": "mexico-hwy-cell-61-32",
       "file": "mexico-hwy-cell-61-32.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -11361,7 +11361,7 @@
     {
       "id": "mexico-hwy-cell-61-33",
       "file": "mexico-hwy-cell-61-33.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -12482,7 +12482,7 @@
     {
       "id": "new-brunswick",
       "file": "new-brunswick.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 2116,
       "restrictionRelations": 2328,
@@ -12526,12 +12526,12 @@
       },
       "addrRawBytes": 301040,
       "referenceInstalled": true,
-      "addressInstalled": true
+      "addressInstalled": false
     },
     {
       "id": "new-brunswick-hwy",
       "file": "new-brunswick-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 1469,
       "restrictionRelations": 1771,
@@ -12612,7 +12612,7 @@
     {
       "id": "new-hampshire",
       "file": "new-hampshire.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 1338,
       "restrictionRelations": 2069,
@@ -12645,7 +12645,7 @@
       "addrSha256": "d24fdbb17334c4767ebbeceace38f03152733f43f4372998dcac0c5c480c4fa0",
       "addrCount": 16396,
       "referenceInstalled": true,
-      "addressInstalled": true,
+      "addressInstalled": false,
       "losslessOptimization": {
         "addrFile": {
           "rawSha256": "9605375f604ba7d2852097b7cdace1add59f26f1b8f33b960412b947f999b2eb",
@@ -12669,7 +12669,7 @@
     {
       "id": "new-hampshire-cell-66-53",
       "file": "new-hampshire-cell-66-53.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -12720,7 +12720,7 @@
     {
       "id": "new-hampshire-cell-66-54",
       "file": "new-hampshire-cell-66-54.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -12771,7 +12771,7 @@
     {
       "id": "new-hampshire-cell-67-53",
       "file": "new-hampshire-cell-67-53.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -12822,7 +12822,7 @@
     {
       "id": "new-hampshire-cell-67-54",
       "file": "new-hampshire-cell-67-54.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -12873,7 +12873,7 @@
     {
       "id": "new-hampshire-hwy",
       "file": "new-hampshire-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 933,
       "restrictionRelations": 1188,
@@ -12954,7 +12954,7 @@
     {
       "id": "new-jersey",
       "file": "new-jersey.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 15190,
       "restrictionRelations": 24237,
@@ -12988,12 +12988,12 @@
       "addrSha256": "0251dd9720efca423dde26f3b05833fcbb5b5285e16af9f221ccd6e2c694ac25",
       "addrCount": 93066,
       "referenceInstalled": true,
-      "addressInstalled": true
+      "addressInstalled": false
     },
     {
       "id": "new-jersey-hwy",
       "file": "new-jersey-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 10384,
       "restrictionRelations": 15724,
@@ -13056,7 +13056,7 @@
     {
       "id": "new-mexico",
       "file": "new-mexico.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 1188,
       "restrictionRelations": 1855,
@@ -13108,12 +13108,12 @@
       },
       "addrRawBytes": 374047,
       "referenceInstalled": true,
-      "addressInstalled": true
+      "addressInstalled": false
     },
     {
       "id": "new-mexico-cell-60-35",
       "file": "new-mexico-cell-60-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13164,7 +13164,7 @@
     {
       "id": "new-mexico-cell-60-36",
       "file": "new-mexico-cell-60-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13215,7 +13215,7 @@
     {
       "id": "new-mexico-cell-60-37",
       "file": "new-mexico-cell-60-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13266,7 +13266,7 @@
     {
       "id": "new-mexico-cell-60-38",
       "file": "new-mexico-cell-60-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13317,7 +13317,7 @@
     {
       "id": "new-mexico-cell-61-35",
       "file": "new-mexico-cell-61-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13368,7 +13368,7 @@
     {
       "id": "new-mexico-cell-61-36",
       "file": "new-mexico-cell-61-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13419,7 +13419,7 @@
     {
       "id": "new-mexico-cell-61-37",
       "file": "new-mexico-cell-61-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13470,7 +13470,7 @@
     {
       "id": "new-mexico-cell-61-38",
       "file": "new-mexico-cell-61-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13521,7 +13521,7 @@
     {
       "id": "new-mexico-cell-62-35",
       "file": "new-mexico-cell-62-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13572,7 +13572,7 @@
     {
       "id": "new-mexico-cell-62-36",
       "file": "new-mexico-cell-62-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13623,7 +13623,7 @@
     {
       "id": "new-mexico-cell-62-37",
       "file": "new-mexico-cell-62-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13674,7 +13674,7 @@
     {
       "id": "new-mexico-cell-62-38",
       "file": "new-mexico-cell-62-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13725,7 +13725,7 @@
     {
       "id": "new-mexico-cell-63-35",
       "file": "new-mexico-cell-63-35.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13776,7 +13776,7 @@
     {
       "id": "new-mexico-cell-63-36",
       "file": "new-mexico-cell-63-36.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13827,7 +13827,7 @@
     {
       "id": "new-mexico-cell-63-37",
       "file": "new-mexico-cell-63-37.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13878,7 +13878,7 @@
     {
       "id": "new-mexico-cell-63-38",
       "file": "new-mexico-cell-63-38.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -13929,7 +13929,7 @@
     {
       "id": "new-mexico-hwy",
       "file": "new-mexico-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 646,
       "restrictionRelations": 1106,
@@ -15230,7 +15230,7 @@
     {
       "id": "pennsylvania-hwy",
       "file": "pennsylvania-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 7388,
       "restrictionRelations": 12268,
@@ -16127,7 +16127,7 @@
     {
       "id": "rhode-island",
       "file": "rhode-island.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 735,
       "restrictionRelations": 1376,
@@ -16160,7 +16160,7 @@
       "addrSha256": "e0c6716fe2845475536fa418e305c52fc4b81053af751c22a35f8687e5f4635a",
       "addrCount": 3712,
       "referenceInstalled": true,
-      "addressInstalled": true,
+      "addressInstalled": false,
       "losslessOptimization": {
         "addrFile": {
           "rawSha256": "756764e28a1606de31abb0036fb1e7b25f9b4b7247e93e3b03ca9df67750f8d0",
@@ -16176,7 +16176,7 @@
     {
       "id": "rhode-island-hwy",
       "file": "rhode-island-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 550,
       "restrictionRelations": 875,
@@ -18196,7 +18196,7 @@
     {
       "id": "vermont",
       "file": "vermont.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 838,
       "restrictionRelations": 1096,
@@ -18229,7 +18229,7 @@
       "addrSha256": "a511d0a8a5608ac453f082bf4ec7758cfd9ddbc11ac15e01317303593526008d",
       "addrCount": 243969,
       "referenceInstalled": true,
-      "addressInstalled": true,
+      "addressInstalled": false,
       "addrRawBytes": 3784357,
       "losslessOptimization": {
         "addrFile": {
@@ -18245,7 +18245,7 @@
     {
       "id": "vermont-hwy",
       "file": "vermont-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 619,
       "restrictionRelations": 705,
@@ -18450,7 +18450,7 @@
     {
       "id": "virginia-hwy",
       "file": "virginia-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 3958,
       "restrictionRelations": 7771,
@@ -18750,7 +18750,7 @@
     {
       "id": "west-virginia",
       "file": "west-virginia.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 623,
       "restrictionRelations": 787,
@@ -18783,7 +18783,7 @@
       "regionName": "West Virginia, USA",
       "sourceUrl": "https://download.geofabrik.de/north-america/us/west-virginia.html",
       "referenceInstalled": true,
-      "addressInstalled": true,
+      "addressInstalled": false,
       "losslessOptimization": {
         "addrFile": {
           "rawSha256": "0c99ba40cf227fa1c11fd96db7da4cc7ca918198c849e23342d52b2d259722ca",
@@ -18807,7 +18807,7 @@
     {
       "id": "west-virginia-cell-63-48",
       "file": "west-virginia-cell-63-48.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -18858,7 +18858,7 @@
     {
       "id": "west-virginia-cell-63-49",
       "file": "west-virginia-cell-63-49.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -18909,7 +18909,7 @@
     {
       "id": "west-virginia-cell-63-50",
       "file": "west-virginia-cell-63-50.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -18960,7 +18960,7 @@
     {
       "id": "west-virginia-cell-64-48",
       "file": "west-virginia-cell-64-48.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19011,7 +19011,7 @@
     {
       "id": "west-virginia-cell-64-49-0",
       "file": "west-virginia-cell-64-49-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19062,7 +19062,7 @@
     {
       "id": "west-virginia-cell-64-49-1",
       "file": "west-virginia-cell-64-49-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19113,7 +19113,7 @@
     {
       "id": "west-virginia-cell-64-49-2",
       "file": "west-virginia-cell-64-49-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19164,7 +19164,7 @@
     {
       "id": "west-virginia-cell-64-49-3",
       "file": "west-virginia-cell-64-49-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19215,7 +19215,7 @@
     {
       "id": "west-virginia-cell-64-50",
       "file": "west-virginia-cell-64-50.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19266,7 +19266,7 @@
     {
       "id": "west-virginia-cell-64-51",
       "file": "west-virginia-cell-64-51.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19317,7 +19317,7 @@
     {
       "id": "west-virginia-cell-65-49",
       "file": "west-virginia-cell-65-49.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19368,7 +19368,7 @@
     {
       "id": "west-virginia-hwy",
       "file": "west-virginia-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 386,
       "restrictionRelations": 506,
@@ -19552,7 +19552,7 @@
     {
       "id": "wyoming",
       "file": "wyoming.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 184,
       "restrictionRelations": 260,
@@ -19585,7 +19585,7 @@
       "addrSha256": "2e2e05b1cccb2fb8ee53eaebe70743832ed6ed98c5d12156495d4be3ae96f1ca",
       "addrCount": 7994,
       "referenceInstalled": true,
-      "addressInstalled": true,
+      "addressInstalled": false,
       "losslessOptimization": {
         "addrFile": {
           "rawSha256": "e013a672fa4ffafd29b0d56b2352250813ce8fde791666555331a6e1bfed54a7",
@@ -19601,7 +19601,7 @@
     {
       "id": "wyoming-hwy",
       "file": "wyoming-hwy.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "restrictions": 116,
       "restrictionRelations": 160,
@@ -19741,7 +19741,7 @@
     {
       "id": "maryland-cell-64-51-0",
       "file": "maryland-cell-64-51-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19782,7 +19782,7 @@
     {
       "id": "maryland-cell-64-51-1",
       "file": "maryland-cell-64-51-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19823,7 +19823,7 @@
     {
       "id": "maryland-cell-64-51-2",
       "file": "maryland-cell-64-51-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19864,7 +19864,7 @@
     {
       "id": "maryland-cell-64-51-3-0-0",
       "file": "maryland-cell-64-51-3-0-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19905,7 +19905,7 @@
     {
       "id": "maryland-cell-64-51-3-0-1",
       "file": "maryland-cell-64-51-3-0-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19946,7 +19946,7 @@
     {
       "id": "maryland-cell-64-51-3-0-2",
       "file": "maryland-cell-64-51-3-0-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -19987,7 +19987,7 @@
     {
       "id": "maryland-cell-64-51-3-0-3",
       "file": "maryland-cell-64-51-3-0-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20028,7 +20028,7 @@
     {
       "id": "maryland-cell-64-51-3-1",
       "file": "maryland-cell-64-51-3-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20069,7 +20069,7 @@
     {
       "id": "maryland-cell-64-51-3-2",
       "file": "maryland-cell-64-51-3-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20110,7 +20110,7 @@
     {
       "id": "maryland-cell-64-51-3-3",
       "file": "maryland-cell-64-51-3-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20151,7 +20151,7 @@
     {
       "id": "maryland-cell-64-50",
       "file": "maryland-cell-64-50.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20192,7 +20192,7 @@
     {
       "id": "maryland-cell-64-52",
       "file": "maryland-cell-64-52.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20233,7 +20233,7 @@
     {
       "id": "maryland-cell-63-52",
       "file": "maryland-cell-63-52.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20274,7 +20274,7 @@
     {
       "id": "maryland-cell-63-51",
       "file": "maryland-cell-63-51.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20315,7 +20315,7 @@
     {
       "id": "massachusetts-cell-66-54-0-0",
       "file": "massachusetts-cell-66-54-0-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20356,7 +20356,7 @@
     {
       "id": "massachusetts-cell-66-54-0-1-0",
       "file": "massachusetts-cell-66-54-0-1-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20397,7 +20397,7 @@
     {
       "id": "massachusetts-cell-66-54-0-1-1",
       "file": "massachusetts-cell-66-54-0-1-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20438,7 +20438,7 @@
     {
       "id": "massachusetts-cell-66-54-0-1-2",
       "file": "massachusetts-cell-66-54-0-1-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20479,7 +20479,7 @@
     {
       "id": "massachusetts-cell-66-54-0-1-3",
       "file": "massachusetts-cell-66-54-0-1-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20520,7 +20520,7 @@
     {
       "id": "massachusetts-cell-66-54-0-2",
       "file": "massachusetts-cell-66-54-0-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20561,7 +20561,7 @@
     {
       "id": "massachusetts-cell-66-54-0-3",
       "file": "massachusetts-cell-66-54-0-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20602,7 +20602,7 @@
     {
       "id": "massachusetts-cell-66-54-1",
       "file": "massachusetts-cell-66-54-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20643,7 +20643,7 @@
     {
       "id": "massachusetts-cell-66-53",
       "file": "massachusetts-cell-66-53.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20684,7 +20684,7 @@
     {
       "id": "massachusetts-cell-65-54",
       "file": "massachusetts-cell-65-54.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20725,7 +20725,7 @@
     {
       "id": "massachusetts-cell-65-55",
       "file": "massachusetts-cell-65-55.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20766,7 +20766,7 @@
     {
       "id": "massachusetts-cell-65-53",
       "file": "massachusetts-cell-65-53.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20807,7 +20807,7 @@
     {
       "id": "massachusetts-cell-66-55",
       "file": "massachusetts-cell-66-55.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20848,7 +20848,7 @@
     {
       "id": "new-jersey-cell-65-52-0",
       "file": "new-jersey-cell-65-52-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20889,7 +20889,7 @@
     {
       "id": "new-jersey-cell-65-52-1-0",
       "file": "new-jersey-cell-65-52-1-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20930,7 +20930,7 @@
     {
       "id": "new-jersey-cell-65-52-1-1",
       "file": "new-jersey-cell-65-52-1-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -20971,7 +20971,7 @@
     {
       "id": "new-jersey-cell-65-52-1-2",
       "file": "new-jersey-cell-65-52-1-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21012,7 +21012,7 @@
     {
       "id": "new-jersey-cell-65-52-1-3-0",
       "file": "new-jersey-cell-65-52-1-3-0.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21053,7 +21053,7 @@
     {
       "id": "new-jersey-cell-65-52-1-3-1",
       "file": "new-jersey-cell-65-52-1-3-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21094,7 +21094,7 @@
     {
       "id": "new-jersey-cell-65-52-1-3-2",
       "file": "new-jersey-cell-65-52-1-3-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21135,7 +21135,7 @@
     {
       "id": "new-jersey-cell-65-52-1-3-3",
       "file": "new-jersey-cell-65-52-1-3-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21176,7 +21176,7 @@
     {
       "id": "new-jersey-cell-65-52-2",
       "file": "new-jersey-cell-65-52-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21217,7 +21217,7 @@
     {
       "id": "new-jersey-cell-65-52-3",
       "file": "new-jersey-cell-65-52-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21258,7 +21258,7 @@
     {
       "id": "new-jersey-cell-65-53",
       "file": "new-jersey-cell-65-53.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21299,7 +21299,7 @@
     {
       "id": "new-jersey-cell-64-52-1",
       "file": "new-jersey-cell-64-52-1.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21340,7 +21340,7 @@
     {
       "id": "new-jersey-cell-64-52-2",
       "file": "new-jersey-cell-64-52-2.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21381,7 +21381,7 @@
     {
       "id": "new-jersey-cell-64-52-3",
       "file": "new-jersey-cell-64-52-3.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21422,7 +21422,7 @@
     {
       "id": "pennsylvania-hwy-cell-64-52",
       "file": "pennsylvania-hwy-cell-64-52.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21463,7 +21463,7 @@
     {
       "id": "pennsylvania-hwy-cell-65-52",
       "file": "pennsylvania-hwy-cell-65-52.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21504,7 +21504,7 @@
     {
       "id": "pennsylvania-hwy-cell-65-51",
       "file": "pennsylvania-hwy-cell-65-51.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21545,7 +21545,7 @@
     {
       "id": "pennsylvania-hwy-cell-64-51",
       "file": "pennsylvania-hwy-cell-64-51.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21586,7 +21586,7 @@
     {
       "id": "pennsylvania-hwy-cell-65-49",
       "file": "pennsylvania-hwy-cell-65-49.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21627,7 +21627,7 @@
     {
       "id": "pennsylvania-hwy-cell-65-50",
       "file": "pennsylvania-hwy-cell-65-50.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21668,7 +21668,7 @@
     {
       "id": "pennsylvania-hwy-cell-66-51",
       "file": "pennsylvania-hwy-cell-66-51.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21709,7 +21709,7 @@
     {
       "id": "pennsylvania-hwy-cell-66-52",
       "file": "pennsylvania-hwy-cell-66-52.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21750,7 +21750,7 @@
     {
       "id": "pennsylvania-hwy-cell-64-50",
       "file": "pennsylvania-hwy-cell-64-50.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21791,7 +21791,7 @@
     {
       "id": "pennsylvania-hwy-cell-64-49",
       "file": "pennsylvania-hwy-cell-64-49.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21832,7 +21832,7 @@
     {
       "id": "pennsylvania-hwy-cell-66-50",
       "file": "pennsylvania-hwy-cell-66-50.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21873,7 +21873,7 @@
     {
       "id": "pennsylvania-hwy-cell-66-49",
       "file": "pennsylvania-hwy-cell-66-49.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21914,7 +21914,7 @@
     {
       "id": "virginia-hwy-cell-63-51",
       "file": "virginia-hwy-cell-63-51.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21955,7 +21955,7 @@
     {
       "id": "virginia-hwy-cell-64-51",
       "file": "virginia-hwy-cell-64-51.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -21996,7 +21996,7 @@
     {
       "id": "virginia-hwy-cell-63-50",
       "file": "virginia-hwy-cell-63-50.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -22037,7 +22037,7 @@
     {
       "id": "virginia-hwy-cell-63-49",
       "file": "virginia-hwy-cell-63-49.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -22078,7 +22078,7 @@
     {
       "id": "virginia-hwy-cell-63-48",
       "file": "virginia-hwy-cell-63-48.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -22119,7 +22119,7 @@
     {
       "id": "virginia-hwy-cell-64-50",
       "file": "virginia-hwy-cell-64-50.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -22160,7 +22160,7 @@
     {
       "id": "virginia-hwy-cell-63-52",
       "file": "virginia-hwy-cell-63-52.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",
@@ -22201,7 +22201,7 @@
     {
       "id": "virginia-hwy-cell-64-52",
       "file": "virginia-hwy-cell-64-52.graph.bin",
-      "installed": true,
+      "installed": false,
       "version": 5,
       "scope": "subregion",
       "tier": "watch-cell",

@@ -14,7 +14,7 @@ const graph: SignedRoadGraph = {
   lat: Float64Array.from([origin.lat, junction.lat, finish.lat]), lon: Float64Array.from([origin.lon, junction.lon, finish.lon]),
   from: Uint32Array.from([0, 1]), to: Uint32Array.from([1, 2]),
   distM: Float64Array.from([metres(origin, vertex) + metres(vertex, junction), metres(junction, finish)]), speedKph: Uint8Array.from([45, 55]),
-  flags: Uint8Array.from([1, 1]), cls: Uint8Array.from([0, 1]), nameIdx: Uint32Array.from([1, 2]), refIdx: new Uint32Array(2), wayId: Float64Array.from([1234, 5678]),
+  flags: Uint8Array.from([1, 1]), cls: Uint8Array.from([0, 1]), nameIdx: Uint32Array.from([1, 2]), refIdx: Uint32Array.from([0, 2]), wayId: Float64Array.from([1234, 5678]),
   shapeStart: Uint32Array.from([0, 1, 1]), shapeLatDelta: Int32Array.from([20_000]), shapeLonDelta: Int32Array.from([100_000]),
   adjStart: Uint32Array.from([0, 1, 2, 2]), adjArc: Uint32Array.from([0, 2]),
 };

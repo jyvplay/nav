@@ -4,6 +4,8 @@ A working continuation of the supplied WatchNav application: its original map re
 
 ## Start here
 
+**2026-12-22 honest status:** this workspace runs standalone (no PostgreSQL configured, no hosted regional/TIGER/PRISEC payloads — see `docs/TASK_LEDGER.md`). 46/46 local OSM neighborhood excerpts are on disk, SHA-256-verified and persisted; the app is a production build that boots with or without a database. Health endpoint reports the database state honestly. Do not read `public/coverage.json`'s database fields as live — PostgreSQL-backed features report unavailable; ledgers are re-measured honestly by `node scripts/publish-disk-coverage.mjs`.
+
 - **`/`** — navigation console, device simulator, route planner, map layers, map library, saved routes and diagnostics. Start the Golden simulation, change the device profile, or switch between glance and full controls.
 - **`/wrist?wearable=1`** — dedicated watch-sized entry. Send an accessible **HTTPS** URL in Messages or Mail. The wrist bundle excludes the desktop console and QR encoder. The PWA manifest requests fullscreen; the viewer determines whether it is available.
 - **System stats → Features & counts / Unfinished tasks** — downloadable ledgers, also available in [docs/FEATURE_LEDGER.md](docs/FEATURE_LEDGER.md) and [docs/TASK_LEDGER.md](docs/TASK_LEDGER.md).

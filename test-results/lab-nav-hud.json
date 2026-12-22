@@ -1,6 +1,6 @@
 {
  "passed": true,
- "testedAt": "2026-12-18T12:22:35.956Z",
+ "testedAt": "2026-12-22T17:49:28.661Z",
  "checks": [
   "PASS 1. corner advisory — R 76 m (truth 80) · 0.84 g · advisory 24 mph · 597 m ahead · DEM claims withheld",
   "PASS 2. inside-line potential — 1.2 m total over 1 bend(s) · 0 surveyed / 1 modelled · sums consistent",
