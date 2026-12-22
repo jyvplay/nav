@@ -1,7 +1,12 @@
 {
-  "testedAt": "2026-12-18T03:29:44.213Z",
+  "testedAt": "2026-12-22T19:56:55.520Z",
   "passed": true,
-  "checks": 17,
+  "checks": 14,
+  "skipped": [
+    "dc-wnr1-range-index:not-hosted",
+    "city_was:not-hosted",
+    "vt-nh-join:not-hosted"
+  ],
   "golden": {
     "km": 5.209804798024703,
     "snapFromM": 0,

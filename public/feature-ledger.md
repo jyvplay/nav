@@ -6,9 +6,9 @@ Last re-measured **2026-12-22** on this deployment — disk-verified, PostgreSQL
 
 | Item | Measured count | Interpretation |
 |---|---:|---|
-| Distinct OSM road-way IDs | **unknown** | Unavailable — PostgreSQL is not configured on this deployment, so no OSM way inventory can be re-measured. **Not** 2.27M (that was a prior-workspace figure and is not verified here). |
-| Tagged address nodes | **unknown** | Unavailable — PostgreSQL is not configured. **Not** 2,508,290 (prior-workspace figure, not re-verified here). Local excerpts host 17,183 tagged address nodes across their 46 payloads. |
-| Recorded graph linework | **unknown** | Unavailable — PostgreSQL not configured; 333,528 bytes of graph payloads across 46 verified local excerpts instead (9,245 OSM ways / 11,894 contracted edges / 9,343 junctions / 34,714 shape points). |
+| Distinct OSM road-way IDs in hosted excerpts | **9,245** | Decoded directly from the 46 hash-verified `.wnz` graph payloads on this deployment (`scripts/audit-honesty.mjs`). No unit-consistent North America way denominator exists, so **no road-count percentage is claimed**. **Not** 2.27M (prior-workspace DB figure, not re-verified here; PostgreSQL is not configured). |
+| Tagged address nodes in hosted excerpts | **17,183** | Exact WNA1 tagged nodes across the 46 excerpt address payloads. 17,183 / ~218.5M US+CA+MX delivery/dwelling reference = **0.0079%** (mixed statistical units — a ratio, **not** address completeness). **Not** 2,508,290 (prior-workspace DB figure, not re-verified here). |
+| Hosted directed linework | **1,067.04 directed-edge km** | Sum of directed arc lengths over the 46 excerpt graphs (9,245 ways / 11,894 directed edges / 9,343 nodes / 34,714 shape points; 333,528 B graph payloads). Directed arcs double-count two-way ways, so unique physical-road km is lower and not claimed. vs ~8.3M km NA reference = **0.0129%** length ratio, not coverage. |
 | Directed graph shards verified on disk | **46** | All 46 local neighborhood excerpts (data/neighborhoods/*.json), every one SHA-256 byte-verified against its hosted receipt. |
 | Regional / backbone graph payloads | **0/361** | No .graph.bin/.deflate or TGR2 county file exists anywhere on this deployment. Rows in the catalog record intended upstream receipts; they are **not** on disk and are not served. |
 | Census primary/secondary roads | **0/52 files on disk** | 52/52 source files were verified in a prior workspace; this workspace has none. Not a turn-by-turn graph. |
@@ -52,8 +52,9 @@ Last re-measured **2026-12-22** on this deployment — disk-verified, PostgreSQL
 - Golden routes: 14/14 workspace-core checks pass — three-excerpt join (5.21 km, snaps 0/23 m, all regions joined), local-street-only route (geometry-bound assertion; route length ≥ straight line), WNR1/city-sector/VT-NH joins are fixture-absent and fail loudly.
 - Lane cohesion: 19/19 · route integrity: 6/6 · directed road policy: pass · NA route policies: pass · restored modules: pass · start tolerance: pass · glide/hydroplaning/radar/release-watch/lab-nav-hud: pass.
 - .bin persistence: **46/46** local excerpts persist through production save → shell-cache rotation → readback → corruption detection (`scripts/test-bin-persistence-real.ts`). Browser/device eviction is not tested here (no bundled Chromium).
-- Production build: `npx next typegen` + `tsc --noEmit` + `npm run build` all pass; standalone server serves `/`, `/wrist`, `/api/health` (503 honest), `/api/coverage`, `/network-status.json`, neighborhood payloads (graph/addr/scene byte-exact).
-- Browser integration / physical watchOS: **not performed** on this deployment.
+- Production build: `npx next typegen` + `tsc --noEmit` + `npm run build` all pass; standalone server serves `/`, `/wrist`, `/api/health` (200 liveness, `degraded:true` + `database:not_configured` in standalone mode), `/api/coverage`, `/network-status.json`, neighborhood payloads (graph/addr/scene byte-exact).
+- Honesty audit (2026-12-22 red-team): **22/22 live checks pass** — `node scripts/audit-honesty.mjs --base-url=<preview>` verifies every catalog `installed` claim, master-map/coverage/network-status agreement (4 exact joins, 1,051 stale), and byte-exact neighborhood payloads. See docs/HONESTY_AUDIT.md. Fixed this turn: PRISEC/static catalogs falsely claimed installed files, stale Dec-18 master-map displayed as current, `/api/coverage` counted 1,055 unverified seam joins, a hard-coded “100% of 52 PRISEC hosted” UI claim, ENOENT-crashing test suites, and a 503 health endpoint on a healthy standalone app.
+- Browser integration / physical watchOS: **not performed** on this deployment (no Chromium binary in this sandbox; no watch hardware).
 
 Source attribution: © OpenStreetMap contributors (ODbL), Geofabrik extracts, US Census TIGER/Line, USGS/USDA imagery, Natural Earth, Mapzen/Tilezen elevation. See DATA_SOURCES.md and the per-payload manifests.
 

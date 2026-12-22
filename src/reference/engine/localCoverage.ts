@@ -126,7 +126,7 @@ export interface LocalCoverageSnapshot {
   internationalRegional?: Array<{ id: string; country: string; ways: number; edges: number; addressNodes: number; bytes: number }> | null;
   geofabrikStates?: GeofabrikStateRow[] | null;
   stateCoverage?: StateCoverageRow[] | null;
-  directedGraphs?: { shards:number; neighborhoods:number; regionalAndMetro:number; states:number; subregions:number; backbones:number; bytes:number; addressNodes:number; seamGroups:number|null; verifiedJoins:number|null; crossings:number|null; note:string } | null;
+  directedGraphs?: { shards:number; neighborhoods:number; regionalAndMetro:number; states:number; subregions:number; backbones:number; bytes:number; addressNodes:number; seamGroups:number|null; verifiedJoins:number|null; staleJoins?:number|null; crossings:number|null; note:string } | null;
   prisec?: { cataloged: number; present: number; edges: number; nodes: number; km: number; bytes: number; states: string[] } | null;
   offlineMetros: {
     metrosInstalled: number;
@@ -227,7 +227,7 @@ interface SnapshotDoc {
   internationalRegional?: Array<{ id: string; country: string; ways: number; edges: number; addressNodes: number; bytes: number }> | null;
   geofabrikStates?: GeofabrikStateRow[] | null;
   stateCoverage?: StateCoverageRow[] | null;
-  directedGraphs?: { shards:number; neighborhoods:number; regionalAndMetro:number; states:number; subregions:number; backbones:number; bytes:number; addressNodes:number; seamGroups:number|null; verifiedJoins:number|null; crossings:number|null; note:string } | null;
+  directedGraphs?: { shards:number; neighborhoods:number; regionalAndMetro:number; states:number; subregions:number; backbones:number; bytes:number; addressNodes:number; seamGroups:number|null; verifiedJoins:number|null; staleJoins?:number|null; crossings:number|null; note:string } | null;
 }
 
 function fromSnapshot(doc: SnapshotDoc): LocalCoverageSnapshot {

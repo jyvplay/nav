@@ -1,5 +1,5 @@
 {
-  "measuredAt": "2026-12-22T17:48:58.177Z",
+  "measuredAt": "2026-12-22T19:55:58.326Z",
   "civic": null,
   "pharmacy24": null,
   "museums": null,
@@ -12,10 +12,11 @@
     "backbones": 0,
     "bytes": 0,
     "addressNodes": 0,
-    "seamGroups": 37,
-    "verifiedJoins": 1055,
-    "crossings": 38724,
-    "note": "SHA-256 verified directed graph files. Seam groups are connectivity of installed shards, not continental access or legal-turn certification."
+    "seamGroups": 43,
+    "verifiedJoins": 4,
+    "staleJoins": 1051,
+    "crossings": 105,
+    "note": "SHA-256 verified directed graph files. Seam groups/joins count only pairs whose pinned shard hashes match installed graphs on this deployment (staleJoins are catalogued but not installed). Connectivity of installed shards, not continental access or legal-turn certification."
   },
   "routing": {
     "cataloged": 407,
@@ -2645,7 +2646,7 @@
   "measurement": {
     "schemaVersion": 1,
     "databaseStatus": "unavailable",
-    "measuredAt": "2026-12-22T17:48:58.177Z",
+    "measuredAt": "2026-12-22T19:55:58.326Z",
     "source": "on-disk SHA-256 verification only (PostgreSQL not configured; database fields are null, never zero)",
     "note": "Re-run scripts/measure-corpus.ts with a live PostgreSQL to publish a database-backed snapshot."
   }

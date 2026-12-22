@@ -59,10 +59,18 @@ async function measureFiles(){
   for(const a of listed||[]){
     if(await neighborhoodPart(a.file)&&await neighborhoodPart(a.sceneFile)&&(!a.addrFile||await neighborhoodPart(a.addrFile)))areas.push(a);
   }
-  const terrain=await readPublicJson<{tiles:{path:string;bytes:number;sha256:string}[]}>('terrain/index.json');
+  // terrain/index.json ships as {files:[path]} (no per-tile size/SHA in the catalog);
+  // older shapes used {tiles:[{path,bytes,sha256}]}. Accept both: hash-verified tiles
+  // when receipts exist, otherwise count only files physically present on disk.
+  const terrain=await readPublicJson<{tiles?:{path:string;bytes:number;sha256:string}[];files?:string[]}>('terrain/index.json');
   let terrainTiles=0,terrainBytes=0;
   for(const t of terrain?.tiles??[]){
     try{const b=await fs.readFile(path.join(process.cwd(),'public',t.path));if(b.length===t.bytes&&createHash('sha256').update(b).digest('hex')===t.sha256){terrainTiles++;terrainBytes+=b.length;}}catch{/* no file, no count */}
+  }
+  if(terrain?.files){
+    for(const rel of terrain.files){
+      try{const st=await fs.stat(path.join(process.cwd(),'public',rel));if(st.isFile()&&st.size>0){terrainTiles++;terrainBytes+=st.size;}}catch{/* no file, no count */}
+    }
   }
 
   // An index or a filename is not proof: check size and full SHA-256 for every hosted asset.
@@ -174,7 +182,31 @@ async function measureFiles(){
   for (const r of directedRows) {
     if (r.addrFile && await verifiedAsset({path:`/routing/${r.addrFile}`,bytes:r.addrBytes ?? 0,sha256:r.addrSha256 ?? ''})) verifiedDirectedAddressRecords += r.addrCount ?? 0;
   }
-  const seamTable = await readPublicJson<{ components?: number[]; pairs?: Array<{ kept?: number }>; crossings?: number }>('routing/seams.json');
+  const seamTable = await readPublicJson<{ shards?: Record<string,string>; components?: number[]; pairs?: Array<{ a?: string; b?: string; kept?: number }>; crossings?: number }>('routing/seams.json');
+  // A seam pair is a VERIFIED join only when both endpoint shards are installed on
+  // this deployment AND the seam table's pinned SHA-256 matches the installed graph.
+  // Counting raw seams.json pairs (1,055) as verified while only 46 shards exist
+  // overstated connectivity 250x; scripts/publish-network-status.mjs already applied
+  // this filter — /api/coverage must agree with it. Stale pairs are reported, not hidden.
+  const installedShardHash = new Map<string,string>();
+  for (const a of areas) if (a.sha256) installedShardHash.set(a.id, a.sha256);
+  for (const r of directedRows) if (r.id && r.sha256) installedShardHash.set(r.id, r.sha256);
+  const seamAdjacency = new Map<string, Set<string>>([...installedShardHash.keys()].map(id => [id, new Set<string>()]));
+  let exactJoins = 0, exactCrossings = 0;
+  for (const p of seamTable?.pairs ?? []) {
+    if (!p.a || !p.b) continue;
+    const pinOk = seamTable?.shards?.[p.a] === installedShardHash.get(p.a) && seamTable?.shards?.[p.b] === installedShardHash.get(p.b);
+    if (!pinOk || !seamAdjacency.has(p.a) || !seamAdjacency.has(p.b)) continue;
+    seamAdjacency.get(p.a)!.add(p.b); seamAdjacency.get(p.b)!.add(p.a);
+    exactJoins++; exactCrossings += p.kept ?? 0;
+  }
+  const seamSeen = new Set<string>(); let exactGroups = 0;
+  for (const id of seamAdjacency.keys()) {
+    if (seamSeen.has(id)) continue;
+    exactGroups++;
+    const stack = [id]; seamSeen.add(id);
+    while (stack.length) { const cur = stack.pop()!; for (const nx of seamAdjacency.get(cur) ?? []) if (!seamSeen.has(nx)) { seamSeen.add(nx); stack.push(nx); } }
+  }
   const directedInventory = {
     shards: areas.length + directedRows.length,
     neighborhoods: areas.length,
@@ -184,10 +216,11 @@ async function measureFiles(){
     backbones: directedRows.filter(r => r.scope === 'backbone').length,
     bytes: directedRows.reduce((n, r) => n + (r.bytes ?? 0), 0),
     addressNodes: verifiedDirectedAddressRecords,
-    seamGroups: seamTable?.components?.length ?? null,
-    verifiedJoins: seamTable?.pairs?.length ?? null,
-    crossings: seamTable?.crossings ?? seamTable?.pairs?.reduce((n, p) => n + (p.kept ?? 0), 0) ?? null,
-    note: 'SHA-256 verified directed graph files. Seam groups are connectivity of installed shards, not continental access or legal-turn certification.',
+    seamGroups: seamTable ? exactGroups : null,
+    verifiedJoins: seamTable ? exactJoins : null,
+    staleJoins: seamTable ? (seamTable.pairs?.length ?? 0) - exactJoins : null,
+    crossings: seamTable ? exactCrossings : null,
+    note: 'SHA-256 verified directed graph files. Seam groups/joins count only pairs whose pinned shard hashes match installed graphs on this deployment (staleJoins are catalogued but not installed). Connectivity of installed shards, not continental access or legal-turn certification.',
   };
 
   const backboneRows: Array<{ id:string; parent?:string; country:string; ways:number; edges:number; bytes:number; pois:number; poiBytes:number; categories:{college:number;bar:number;worship:number;school:number;mall:number;park:number;rvpark:number;campsite:number;autorepair:number;pharmacy24:number;cityhall:number}; newCategories:boolean; named:number; tagged:number }> = [];
